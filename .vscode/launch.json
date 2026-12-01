@@ -4,7 +4,7 @@
         "type": "debugpy",
         "request": "launch",
         "name": "2025_11",
-        "program": "${workspaceFolder}/src/2025/day11.py",
+        "program": "${workspaceFolder}/src/2026/day1.py",
         "console": "integratedTerminal",
         "cwd": "${workspaceFolder}",
         // "envFile": "${workspaceFolder}/.env"
