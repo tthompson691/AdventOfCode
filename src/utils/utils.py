@@ -19,6 +19,6 @@ def pull_input_directly(year, day):
     url = f"https://adventofcode.com/{year}/day/{day}/input"
     session = {"session": session_id}
     r = requests.get(url, cookies=session, verify=False)
-    return str(r.content).strip("b'").split("\\n")[:-1]
+    return str(r.content).removeprefix("b'").split("\\n")[:-1]
 
     # return str(r.content).strip("b'")[:-1]
