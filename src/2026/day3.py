@@ -2,18 +2,6 @@ import numpy as np
 
 from utils.utils import read_input
 
-def p1_determine_if_square(tree_loc, size):
-    test_locs = [
-        (tree_loc[0] + size, tree_loc[1]),
-        (tree_loc[0], tree_loc[1] + size),
-        (tree_loc[0] + size, tree_loc[1] + size)
-    ]
-
-    if all(test_loc in tree_locs for test_loc in test_locs):
-        return True
-    else:
-        return False
-
 def determine_all_squares_one_tree_one_size(tree_loc, size):
     p1_trees = p2_trees = 0
     # get all taxicab permutations for a square size
