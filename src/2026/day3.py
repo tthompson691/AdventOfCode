@@ -50,7 +50,7 @@ def determine_all_squares_one_tree_one_size(tree_loc, size):
 def find_all_squares_of_size(size):
     p1_squares = p2_squares = 0
     for tree_loc in tree_locs:
-        p1_tree_squares, p2_tree_squares, all_squares_found = determine_all_squares_one_tree_one_size(tree_loc, size)
+        p1_tree_squares, p2_tree_squares = determine_all_squares_one_tree_one_size(tree_loc, size)
         p1_squares += p1_tree_squares
         p2_squares += p2_tree_squares
     
