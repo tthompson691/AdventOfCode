@@ -81,14 +81,3 @@ if __name__ == "__main__":
             pushes = push_next(pushes)
 
         print(f"PART {part}: {sum(DISTINCT_NUMS)}")
-
-
-    # for b in buttons:
-    #     push_next(0, b)
-
-    # print(f"PART 1: {sum(DISTINCT_NUMS)}")
-
-    # part = 2
-    # DISTINCT_NUMS = set()
-    # for b in buttons:
-    #     push_next(0, b)
