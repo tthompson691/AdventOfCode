@@ -3,8 +3,8 @@
       {
         "type": "debugpy",
         "request": "launch",
-        "name": "2025_11",
-        "program": "${workspaceFolder}/src/2026/day3.py",
+        "name": "Current File",
+        "program": "${file}",
         "console": "integratedTerminal",
         "cwd": "${workspaceFolder}",
         // "envFile": "${workspaceFolder}/.env"
