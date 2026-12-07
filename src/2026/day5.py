@@ -55,12 +55,16 @@ class Button:
             return new_val
 
 def push_next(pushes):
-    cur_val = pushes.pop()
+    num_presses, cur_val = pushes.pop()
+
+    if part == 1 and num_presses == 3:
+        return pushes
+
     for b in buttons:
         new_val = b.push(cur_val)
         if new_val not in DISTINCT_NUMS:
             DISTINCT_NUMS.add(new_val)
-            pushes.append(new_val)
+            pushes.append([num_presses + 1, new_val])
 
     return pushes
 
@@ -68,14 +72,15 @@ def push_next(pushes):
 if __name__ == "__main__":
     raw_buttons = read_input(2026, 5, source="real")[0].split(" ")
     buttons = [Button(b) for b in raw_buttons]
-    
-    DISTINCT_NUMS = set(b.push(0) for b in buttons)
-    pushes = [b.push(0) for b in buttons]
-    
-    while pushes != []:
-        pushes = push_next(pushes)
 
-    print(f"PART 2: {sum(DISTINCT_NUMS)}")
+    for part in [1, 2]:
+        DISTINCT_NUMS = set(b.push(0) for b in buttons)
+        pushes = [[1, b.push(0)] for b in buttons]
+        
+        while pushes != []:
+            pushes = push_next(pushes)
+
+        print(f"PART {part}: {sum(DISTINCT_NUMS)}")
 
 
     # for b in buttons:
