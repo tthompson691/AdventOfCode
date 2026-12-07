@@ -1,5 +1,4 @@
 from utils.utils import read_input
-import re
 
 
 def basic_input(cur_val, button_val):
